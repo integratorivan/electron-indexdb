@@ -1,0 +1,28 @@
+{
+  "schema": "modus.request",
+  "version": 2,
+  "id": "req_cd6cb815",
+  "name": "GET Resource1",
+  "method": "GET",
+  "url": "https://api.example.com/reports/resource1/{{id}}",
+  "pathParams": {
+    "id": 1
+  },
+  "headers": [
+    {
+      "id": "h1",
+      "name": "Accept",
+      "value": "application/json",
+      "enabled": true
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "token": "fake-token"
+  },
+  "body": {
+    "kind": "none"
+  },
+  "createdAt": 1758283240613,
+  "updatedAt": 1758283240613
+}

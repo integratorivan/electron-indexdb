@@ -1,0 +1,28 @@
+{
+  "schema": "modus.request",
+  "version": 2,
+  "id": "req_426837b5",
+  "name": "POST Resource3",
+  "method": "POST",
+  "url": "https://api.example.com/reports/resource3/{{id}}",
+  "pathParams": {
+    "id": 1
+  },
+  "headers": [
+    {
+      "id": "h1",
+      "name": "Accept",
+      "value": "application/json",
+      "enabled": true
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "token": "fake-token"
+  },
+  "body": {
+    "kind": "none"
+  },
+  "createdAt": 1758283240613,
+  "updatedAt": 1758283240613
+}

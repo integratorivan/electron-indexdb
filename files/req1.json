@@ -1,0 +1,19 @@
+{
+  "schema": "modus.request",
+  "version": 1,
+  "id": "req_6f8a…",
+  "name": "Get Todo",
+  "method": "GET",
+  "url": "https://jsonplaceholder.typicode.com/todos/{{id}}",
+  "pathParams": { "id": 1 },
+  "query": [],
+  "headers": [
+    { "name": "Accept", "value": "application/json", "enabled": true }
+  ],
+  "auth": { "type": "none" },
+  "body": { "kind": "none" },
+  "options": { "timeoutMs": 15000, "followRedirects": true },
+  "tags": ["sample"],
+  "createdAt": 1726730000000,
+  "updatedAt": 1726730000000
+}

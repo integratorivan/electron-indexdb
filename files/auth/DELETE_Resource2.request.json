@@ -1,0 +1,28 @@
+{
+  "schema": "modus.request",
+  "version": 2,
+  "id": "req_f333e04f",
+  "name": "DELETE Resource2",
+  "method": "DELETE",
+  "url": "https://api.example.com/auth/resource2/{{id}}",
+  "pathParams": {
+    "id": 1
+  },
+  "headers": [
+    {
+      "id": "h1",
+      "name": "Accept",
+      "value": "application/json",
+      "enabled": true
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "token": "fake-token"
+  },
+  "body": {
+    "kind": "none"
+  },
+  "createdAt": 1758283240611,
+  "updatedAt": 1758296702989
+}

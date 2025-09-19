@@ -1,0 +1,28 @@
+{
+  "schema": "modus.request",
+  "version": 2,
+  "id": "req_48bf002d",
+  "name": "PATCH Resource2",
+  "method": "PATCH",
+  "url": "https://api.example.com/users/resource2/{{id}}",
+  "pathParams": {
+    "id": 1
+  },
+  "headers": [
+    {
+      "id": "h1",
+      "name": "Accept",
+      "value": "application/json",
+      "enabled": true
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "token": "fake-token"
+  },
+  "body": {
+    "kind": "none"
+  },
+  "createdAt": 1758283240612,
+  "updatedAt": 1758283240612
+}
